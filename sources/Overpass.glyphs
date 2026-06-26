@@ -99559,6 +99559,7 @@ width = 924;
 color = 4;
 glyphname = iinferior;
 lastChange = "2021-07-21 00:47:47 +0000";
+unicode = 1D62;
 layers = (
 {
 components = (
@@ -99634,6 +99635,7 @@ rightMetricsKey = imod;
 color = 4;
 glyphname = jinferior;
 lastChange = "2021-07-21 00:46:36 +0000";
+unicode = 2C7C;
 layers = (
 {
 components = (
