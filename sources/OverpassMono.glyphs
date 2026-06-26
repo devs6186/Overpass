@@ -195,7 +195,7 @@ name = ss01;
 notes = "Name: Name:";
 },
 {
-code = "sub less hyphen greater by leftRightArrow;\012sub hyphen greater by rightArrow;\012sub less hyphen by leftArrow;\012sub asciicircum bar v by upDownArrow;\012sub asciicircum bar by upArrow;\012sub bar v by downArrow;\012";
+code = "# Disabled in Overpass Mono to preserve monospaced text advances.\012";
 name = calt;
 }
 );
